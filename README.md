@@ -14,4 +14,4 @@ Just a repository that holds all my solutions for the Advent of Code problems
 | 2022 |  11 / 25  | 22 :star: |
 | 2023 |  0 / 25   |  0 :star: |
 | 2024 |  0 / 25   |  0 :star: |
-| 2025 |  7 / 12   | 14 :star: |
+| 2025 |  8 / 12   | 16 :star: |
